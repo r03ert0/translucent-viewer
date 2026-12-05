@@ -5,7 +5,7 @@ import Translucent from "./translucent.js";
 const renderLocations = (scene, locations) => {
   // Add stereotaxic coordinates as spheres
   const geom = new THREE.SphereGeometry(1, 16, 16);
-  const color = 0xff0000;
+  const color = 0xe8453c;
   let j;
   for(j = 0; j < locations.length; j++) {
     const [x, y, z] = locations[j];
